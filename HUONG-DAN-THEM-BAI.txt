@@ -1,0 +1,30 @@
+CÁCH THÊM MỘT BÀI MỚI
+=====================
+
+Mỗi bài gồm 3 file cùng một mã (không dấu, không khoảng trắng), ví dụ mã t85:
+   t85.txt  : lời hội thoại (xem mẫu bên dưới)
+   t85.mp3  : file nghe
+   t85.jpg  : tranh minh hoạ (không bắt buộc)
+
+1) Trên GitHub: Add file -> Upload files -> chọn/kéo 3 file trên -> Commit changes.
+2) Mở danh-sach.txt -> bấm biểu tượng bút chì -> thêm một dòng:
+   t85 | Track 85 · Tên bài
+   (Dòng bắt đầu bằng # là tên nhóm, ví dụ: # 서울대 한국어 2A)
+   -> Commit changes.
+3) Chờ vài phút, tải lại trang web (Ctrl+F5).
+
+MẪU FILE t85.txt
+----------------
+# Tên bài: Track 85 · 감기는 어때요?
+# Mô tả: 서울대 한국어 1B · 말하기 1 · Track 85
+켈리: 줄리앙 씨, 감기는 어때요? 지금도 많이 아파요? | Julien, cảm đỡ chưa?
+줄리앙: 지금은 괜찮아요. 기침만 조금 해요. | Giờ thì ổn rồi.
+
+- Mỗi câu một dòng: Tên: câu tiếng Hàn | nghĩa tiếng Việt (nghĩa có thể bỏ).
+- Dòng không có tên = cùng người nói ở dòng trên.
+- KHÔNG cần ghi thời gian: trang web tự chia câu theo âm thanh.
+  Nếu câu nào lệch: mở bài trên web -> "Sửa bài này" -> chỉnh số giây
+  -> "Tải file .txt" -> tải file mới lên GitHub thay file cũ (cùng tên).
+- Dòng "# Vị trí: 켈리 25 3 | 줄리앙 75 3" (không bắt buộc) đặt tên nhân vật
+  lên tranh: số đầu = % từ trái sang, số sau = % từ trên xuống.
+- Lưu file .txt dạng UTF-8 (Notepad: File > Save as > Encoding: UTF-8).
