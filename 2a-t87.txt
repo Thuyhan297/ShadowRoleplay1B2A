@@ -1,0 +1,15 @@
+# Tên bài: 9과 말하기 1 · 문의할 게 있는데요
+# Mô tả: 서울대 한국어 2A · 9과 · Track 87 · 유진 & 켈리
+# Ngữ pháp: 2a-g84 | 2a-g85 | 2a-g86
+# Vị trí: 유진 17 52 | 켈리 79 12
+
+유진: 여보세요? 켈리 씨 휴대폰이지요? | A lô? Có phải điện thoại của Kelly không? @8.75-12.09
+켈리: 네, 전데요. | Vâng, tôi đây. @12.77-14.25
+유진: 켈리 씨, 저 유진인{데요|1}. 지금 통화 괜찮아요? | Kelly, mình là Yujin đây. Giờ nói chuyện được không? @14.93-20.11
+켈리: 네, 괜찮아요. 숙제하{는 중이었어요|2-1}. | Được, không sao. Mình đang làm bài tập. @20.79-24.35
+유진: 켈리 씨, 한국 전통 음악 좋아하지요? | Kelly thích nhạc truyền thống Hàn Quốc đúng không? @25.09-28.75
+켈리: 네, 좋아해요. 그런데 왜요? | Ừ, thích. Mà sao vậy? @29.41-32.55
+유진: 국립국악원에서 외국인을 위한 국악 수업을 해요. 켈리 씨가 좋아할 것 같아서 전화했어요. | Nhà hát Quốc nhạc Quốc gia có lớp quốc nhạc cho người nước ngoài. Mình nghĩ Kelly sẽ thích nên gọi. @33.25-40.37
+켈리: 그래요? 무슨 요일에 하{는데요|1}? | Vậy à? Học vào thứ mấy? @41.01-43.67
+유진: 매주 토요일에 하는데 자세한 것은 전화해서 물어보세요. 문자로 전화번호 보내 줄게요. | Thứ bảy hằng tuần, chi tiết thì bạn gọi điện hỏi nhé. Mình nhắn số điện thoại cho. @44.39-51.97
+켈리: 네, 고마워요. | Ừ, cảm ơn bạn. @52.69-54.37

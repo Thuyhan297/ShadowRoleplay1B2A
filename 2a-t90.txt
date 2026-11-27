@@ -1,0 +1,14 @@
+# Tên bài: 9과 말하기 2 · 문의할 게 있는데요
+# Mô tả: 서울대 한국어 2A · 9과 · Track 90 · 켈리 & 직원
+# Ngữ pháp: 2a-g88 | 2a-g89
+# Vị trí: 켈리 26 28 | 직원 70 24
+
+켈리: 여보세요? 거기 국립국악원이지요? 문의할 게 있어서 전화드렸는데요. | A lô? Đó là Nhà hát Quốc nhạc Quốc gia phải không ạ? Tôi có việc muốn hỏi nên gọi điện. @8.55-15.49
+직원: 네, 말씀하세요. | Vâng, chị cứ nói ạ. @16.17-17.85
+켈리: 사물놀이를 배우고 싶은데 외국인을 위한 수업은 토요일{밖에|2-2} 없{나요|2-1}? | Tôi muốn học samulnori, lớp cho người nước ngoài chỉ có thứ bảy thôi ạ? @18.55-24.17
+직원: 네, 토요일에만 있는데요. | Vâng, chỉ có vào thứ bảy thôi ạ. @24.85-27.79
+켈리: 신청하려면 어떻게 해야 하지요? | Muốn đăng ký thì phải làm thế nào ạ? @28.49-31.21
+직원: 다음 주 금요일까지 전화나 인터넷으로 하시면 됩니다. | Chị đăng ký qua điện thoại hoặc internet trước thứ sáu tuần sau là được. @31.87-36.55
+켈리: 네, 알겠습니다. 그런데 수업 들을 때 필요한 것이 있{나요|2-1}? | Vâng, tôi hiểu rồi. Mà khi đi học có cần mang gì không ạ? @37.21-42.75
+직원: 아니요, 필요한 것은 모두 무료로 빌려 드리니까 그냥 오시면 됩니다. | Không ạ, đồ cần thiết đều được cho mượn miễn phí nên chị cứ đến là được. @43.39-49.69
+켈리: 감사합니다. | Cảm ơn ạ. @50.35-51.57

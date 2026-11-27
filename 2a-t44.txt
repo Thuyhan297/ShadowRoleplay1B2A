@@ -1,0 +1,14 @@
+# Tên bài: 5과 말하기 1 · 어디에 가면 좋을까요?
+# Mô tả: 서울대 한국어 2A · 5과 · Track 44 · 마리코 & 지연
+# Ngữ pháp: 2a-g42 | 2a-g43
+# Vị trí: 마리코 30 0 | 지연 49 1
+
+마리코: 다음 주에 친구가 한국에 와요. | Tuần sau bạn tôi sang Hàn Quốc. @3.71-6.89
+지연: 그래요? 여행 오는 거예요? | Vậy à? Bạn ấy sang du lịch à? @7.53-11.65
+마리코: 네, 그런데 친구하고 어디에 가면 좋{을까요|1-1}? | Vâng, nhưng đi đâu với bạn ấy thì hay nhỉ? @12.03-15.85
+지연: 안동에 가 봤어요? 안 가 봤으면 한번 가 보세요. | Chị đến Andong chưa? Nếu chưa thì đi thử một lần đi. @16.51-21.73
+마리코: 안동이 어떤 곳이에요? | Andong là nơi như thế nào? @22.37-24.63
+지연: 경치도 아름답고 한국의 전통문화도 느낄 수 있는 곳이에요. | Phong cảnh đẹp, lại có thể cảm nhận văn hóa truyền thống Hàn Quốc. @25.27-30.69
+지연: 친구가 좋아{할 거예요|1-2}. | Chắc bạn chị sẽ thích. @31.05-33.31
+마리코: 아, 그래요? 안동 가는 패키지여행이 있{을까요|1-1}? | À, vậy à? Không biết có tour trọn gói đi Andong không nhỉ? @33.93-38.09
+지연: 네, 있{을 거예요|1-2}. 여행사에 가서 한번 알아보세요. | Chắc là có. Chị đến công ty du lịch hỏi thử xem. @38.75-43.69
