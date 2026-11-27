@@ -1,0 +1,11 @@
+# Tên bài: 1과 말하기 1 · 처음 뵙겠습니다
+# Mô tả: 서울대 한국어 2A · 1과 · Track 04 · 스티븐 & 마리코
+# Ngữ pháp: 2a-g02 | 2a-g03
+# Vị trí: 스티븐 34 2 | 마리코 72 4
+
+마리코: 처음 뵙겠습니다. 저는 다나카 마리코{라고 합니다|1-1}. | Rất vui được gặp anh. Tôi tên là Tanaka Mariko. @3.75-8.19
+스티븐: 만나서 반가워요, 다나카 마리코 씨. 저는 스티븐입니다. | Rất vui được gặp chị, Tanaka Mariko. Tôi là Steven. @8.95-14.41
+마리코: 그냥 마리코{라고|1-1} 부르세요. 실례지만 스티븐 씨는 무슨 일을 하세요? | Cứ gọi tôi là Mariko thôi. Xin lỗi, anh Steven làm nghề gì vậy? @15.11-21.97
+스티븐: 저는 대학교에서 한국 역사를 공부하고 있어요. | Tôi đang học lịch sử Hàn Quốc ở trường đại học. @22.63-26.87
+스티븐: 마리코 씨는 왜 한국어를 공부하세요? | Còn chị Mariko, sao chị học tiếng Hàn? @27.61-30.97
+마리코: 좋아하는 한국 드라마를 한국어로 보{려고|1-2} 공부해요. | Tôi học để xem phim truyền hình Hàn mình thích bằng tiếng Hàn. @31.65-36.31

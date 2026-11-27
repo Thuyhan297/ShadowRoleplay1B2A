@@ -1,0 +1,12 @@
+# Tên bài: 2과 말하기 1 · 취미가 뭐예요?
+# Mô tả: 서울대 한국어 2A · 2과 · Track 14 · 나나 & 정우
+# Ngữ pháp: 2a-g12 | 2a-g13
+# Vị trí: 나나 29 28 | 정우 67 18
+
+나나: 정우 씨는 취미가 뭐예요? | Jeongwoo, sở thích của anh là gì? @3.73-6.21
+정우: 저는 운동하{는 것|1-1}을 좋아해요. 나나 씨는요? | Tôi thích chơi thể thao. Còn Nana? @6.85-10.65
+나나: 저도 운동하{는 것|1-1}을 좋아해요. 정우 씨는 무슨 운동을 잘하세요? | Tôi cũng thích thể thao. Anh giỏi môn gì? @11.41-17.69
+정우: 테니스를 좀 {칠 줄 알아요|1-2}. 나나 씨도 테니스를 {칠 줄 아세요|1-2}? | Tôi biết chơi tennis một chút. Nana cũng biết chơi tennis chứ? @18.37-23.65
+나나: 아니요, 저는 테니스를 전혀 못 쳐요. 시간이 나면 한번 배워 보고 싶어요. | Không, tôi hoàn toàn không biết chơi. Khi có thời gian tôi muốn thử học một lần. @24.33-32.11
+정우: 그럼 제가 가르쳐 드릴까요? | Vậy để tôi dạy cho nhé? @32.77-35.11
+나나: 네, 좋아요. 고마워요. | Vâng, hay quá. Cảm ơn anh. @35.75-38.59
